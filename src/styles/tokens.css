@@ -1,0 +1,85 @@
+/* ==========================================================================
+   DESIGN SYSTEM TOKENS — Inspired by Formula Fitness India Visual Language
+   High-contrast alternating Black / White / Neutral Grey surfaces with
+   Kinetic Electric Green accents (#40C42C, #5CFA44, #8CFA7B, #BEFF69)
+   ========================================================================== */
+
+@font-face {
+  font-family: 'SF UI Display Bold';
+  src: url('https://assets.zyrosite.com/mjEPjGeJv5h2awJV/SF%20UI%20Display%20Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SF UI Display Semibold';
+  src: url('https://assets.zyrosite.com/mjEPjGeJv5h2awJV/SF%20UI%20Display%20Semibold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SF UI Display Medium';
+  src: url('https://assets.zyrosite.com/mjEPjGeJv5h2awJV/SF%20UI%20Display%20Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SF UI Display Light';
+  src: url('https://assets.zyrosite.com/mjEPjGeJv5h2awJV/SF%20UI%20Display%20Light.woff2') format('woff2');
+  font-weight: 300 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Fonts */
+  --font-display: 'SF UI Display Bold', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif;
+  --font-semibold: 'SF UI Display Semibold', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif;
+  --font-medium: 'SF UI Display Medium', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif;
+  --font-body: 'SF UI Display Light', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Surface Colors */
+  --color-bg-black: #000000;
+  --color-bg-charcoal: #212121;
+  --color-bg-card-dark: #1A1A1A;
+  --color-bg-obsidian: #0A1015;
+  --color-bg-white: #FFFFFF;
+  --color-bg-grey-100: #F3F3F3;
+  --color-bg-grey-200: #F2F2F2;
+  --color-bg-grey-300: #F0F0F0;
+
+  /* Brand Electric Green Palette */
+  --color-accent-green: #40C42C;
+  --color-accent-neon: #5CFA44;
+  --color-accent-mint: #8CFA7B;
+  --color-accent-lime: #BEFF69;
+
+  /* Text Colors */
+  --color-text-white: #FFFFFF;
+  --color-text-light-muted: #A3A3A3;
+  --color-text-black: #000000;
+  --color-text-ink: #0A1015;
+  --color-text-slate: #363636;
+  --color-text-slate-blue: #495867;
+  --color-text-muted: #6E6E6E;
+
+  /* Borders & Overlays */
+  --color-border-dark: rgba(255, 255, 255, 0.14);
+  --color-border-light: #DADCE0;
+  --color-overlay-hero: rgba(0, 0, 0, 0.50);
+  --color-overlay-band: rgba(0, 0, 0, 0.52);
+
+  /* Layout & Spacing */
+  --container-max: 1224px;
+  --header-max: 1240px;
+  --header-height: 62px;
+  --radius-btn: 10px;
+  --radius-sharp: 0px;
+  --radius-card: 12px;
+  --transition-btn: 0.2s ease;
+}

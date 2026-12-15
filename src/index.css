@@ -1,0 +1,103 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    background-color: var(--color-bg-black);
+    color: var(--color-text-white);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-semibold-ui {
+    font-family: var(--font-semibold);
+  }
+
+  .font-medium-ui {
+    font-family: var(--font-medium);
+  }
+
+  .font-light-ui {
+    font-family: var(--font-body);
+  }
+}
+
+/* Signature Formula-style crisp buttons */
+.btn-ff-light {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: var(--color-bg-white);
+  color: var(--color-text-black);
+  font-family: var(--font-semibold);
+  font-size: 0.9375rem;
+  padding: 0.9rem 2rem;
+  border-radius: var(--radius-btn);
+  transition: background-color var(--transition-btn), color var(--transition-btn), transform var(--transition-btn);
+  cursor: pointer;
+}
+
+.btn-ff-light:hover {
+  background-color: var(--color-accent-green);
+  color: var(--color-text-white);
+}
+
+.btn-ff-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: var(--color-bg-black);
+  color: var(--color-text-white);
+  font-family: var(--font-semibold);
+  font-size: 0.9375rem;
+  padding: 0.9rem 2rem;
+  border-radius: var(--radius-btn);
+  transition: background-color var(--transition-btn), color var(--transition-btn), transform var(--transition-btn);
+  cursor: pointer;
+}
+
+.btn-ff-dark:hover {
+  background-color: var(--color-accent-green);
+  color: var(--color-text-white);
+}
+
+.btn-ff-green {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: var(--color-accent-green);
+  color: var(--color-text-white);
+  font-family: var(--font-semibold);
+  font-size: 0.9375rem;
+  padding: 0.9rem 2rem;
+  border-radius: var(--radius-btn);
+  transition: background-color var(--transition-btn), color var(--transition-btn), transform var(--transition-btn);
+  cursor: pointer;
+}
+
+.btn-ff-green:hover {
+  background-color: var(--color-accent-neon);
+  color: var(--color-text-black);
+}
+
+/* Signature architectural grid backdrop for dark showcase sections */
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-architectural-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
